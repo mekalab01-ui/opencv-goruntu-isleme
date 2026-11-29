@@ -17,7 +17,7 @@ Her ders tek başına çalışan bir Python dosyasıdır.
 | 03 | [ROI, Döndürme, Zoom](dersler/03_roi_dondurme_zoom.py) | ROI seçimi, bölgesel bulanıklık, `warpAffine`, dijital zoom |
 | 04 | [Aritmetik ve Canlı Filigran](dersler/04_aritmetik_filigran.py) | Taşma vs doyma, `cv2.add`, `addWeighted`, klavye kontrolü |
 | 05 | [Video Kaydı ve Kenar Tespiti](dersler/05_video_kayit_kenar_tespiti.py) | `Canny`, `GaussianBlur`, `VideoWriter`, MP4 kaydı |
-| 06 | [Histogram Analizi](dersler/06_histogram_analizi.py) | `calcHist`, histogram çizimi, pozlama/kontrast teşhisi, `convertScaleAbs` |
+| 06 | [Histogram Analizi](dersler/_06_Ders.py) | `calcHist`, histogram çizimi, pozlama/kontrast teşhisi, `convertScaleAbs` |
 
 ## ⚙️ Kurulum
 
