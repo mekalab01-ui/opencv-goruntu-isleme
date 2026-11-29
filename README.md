@@ -2,42 +2,7 @@
 # 🖼️ OpenCV ile Görüntü İşleme Dersleri
 
 
-def histogram_yorumla(gri):
-    ort = gri.mean()
-    std = gri.std()
 
-    if ort < 70:
-        teshis = "KARANLIK - az pozlanmis"
-    elif ort > 185:
-        teshis = "PARLAK - yanmis olabilir"
-    elif std < 40:
-        teshis = "DUSUK KONTRAST - puslu"
-    else:
-        teshis = "IYI POZLANMIS"
-
-    return teshis, ort, std
-
-
-def ornek_uret(tip):
-    temel = np.zeros((240, 320), dtype=np.uint8)
-    for y in range(240):
-        temel[y, :] = np.linspace(30, 220, 320).astype(np.uint8)
-    cv2.circle(temel, (160, 120), 55, 240, -1)
-    cv2.rectangle(temel, (20, 20), (90, 90), 15, -1)
-
-    if tip == "karanlik":
-        return cv2.convertScaleAbs(temel, alpha=0.35, beta=0)
-    if tip == "parlak":
-        return cv2.convertScaleAbs(temel, alpha=0.5, beta=140)
-    if tip == "dusuk_kontrast":
-        return cv2.convertScaleAbs(temel, alpha=0.30, beta=95)
-    return temel
-
-
-if __name__ == "__main__":
-    print("=" * 62)
-    print(" HİSTOGRAM TEŞHİSİ")
-    
 
 ## 📚 Dersler
 
