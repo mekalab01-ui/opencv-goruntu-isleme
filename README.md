@@ -1,8 +1,11 @@
-
 # 🖼️ OpenCV ile Görüntü İşleme Dersleri
 
+![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-4.x-5C3EE8?logo=opencv&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?logo=numpy&logoColor=white)
 
-
+Python ve OpenCV kullanarak görüntü işlemenin temellerini adım adım öğrendiğim workshop dersleri.
+Her ders tek başına çalışan bir Python dosyasıdır.
 
 ## 📚 Dersler
 
